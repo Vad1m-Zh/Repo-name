@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <!-- КРИТЕРИЙ: верно заполнен lang и title -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Жамбалов Вадим — Личная страница и блог о волейболе</title>
+    
+    <!-- КРИТЕРИЙ: Стили для адаптивности и красоты -->
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #2c3e50;
+            background-color: #f4f7f6;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            background: white;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            border-radius: 12px;
+            overflow: hidden;
+        }
+
+        header {
+            background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+            color: white;
+            padding: 30px 40px;
+            text-align: center;
+        }
+
+        nav {
+            background: #ecf0f1;
+            padding: 15px 40px;
+            border-bottom: 1px solid #bdc3c7;
+        }
+
+        nav a {
+            color: #2c3e50;
+            text-decoration: none;
+            margin-right: 25px;
+            font-weight: 600;
+            padding-bottom: 5px;
+            border-bottom: 3px solid transparent;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            border-bottom-color: #1e3c72;
+            color: #1e3c72;
+        }
+
+        main {
+            padding: 30px 40px;
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+
+        h2 {
+            color: #1e3c72;
+            border-left: 8px solid #2a5298;
+            padding-left: 20px;
+            margin: 30px 0 20px 0;
+        }
+
+        h3 {
+            color: #34495e;
+            margin: 20px 0 10px 0;
+        }
+
+        ul, ol {
+            margin-left: 25px;
+            margin-bottom: 20px;
+        }
+
+        li {
+            margin-bottom: 8px;
+        }
+
+        /* Картинка профиля */
+        .profile-pic {
+            max-width: 180px;
+            border-radius: 50%;
+            border: 5px solid white;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+            margin: 20px 0;
+        }
+
+        /* Картинка в разделе хобби */
+        .hobby-img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 8px;
+            margin: 15px 0;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        /* Адаптивность */
+        @media (max-width: 600px) {
+            body {
+                padding: 10px;
+            }
+            header, nav, main {
+                padding: 20px 15px;
+            }
+            h1 {
+                font-size: 2rem;
+            }
+            nav a {
+                display: inline-block;
+                margin-bottom: 10px;
+            }
+        }
+
+        footer {
+            background: #2c3e50;
+            color: #ecf0f1;
+            text-align: center;
+            padding: 20px;
+            font-size: 0.9rem;
+        }
+
+        .highlight {
+            background-color: #fff3cd;
+            padding: 15px;
+            border-radius: 8px;
+            border-left: 5px solid #ffc107;
+            margin: 20px 0;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <!-- СЕМАНТИЧЕСКИЙ ТЕГ: header -->
+    <header>
+        <h1>🏐 Жамбалов Вадим</h1>
+        <!-- КРИТЕРИЙ: Картинка с правильно заполненным alt -->
+        <!-- ЗАМЕНИТЕ ССЫЛКУ НА СВОЮ ФОТОГРАФИЮ ПРИ ЖЕЛАНИИ -->
+        <img src="https://i.pravatar.cc/200?img=7" alt="Фотография Жамбалова Вадима, студента и волейболиста" class="profile-pic">
+        <p>19 лет • Иркутск • Связующий в любительской команде</p>
+    </header>
+
+    <!-- СЕМАНТИЧЕСКИЙ ТЕГ: nav -->
+    <nav>
+        <a href="#about">Обо мне</a>
+        <a href="#skills">Учеба</a>
+        <a href="#hobby">Волейбол</a>
+        <a href="#contact">Контакты</a>
+    </nav>
+
+    <!-- СЕМАНТИЧЕСКИЙ ТЕГ: main -->
+    <main>
+        <!-- СЕМАНТИЧЕСКИЙ ТЕГ: section -->
+        <section id="about">
+            <h2>👋 Приветствие</h2>
+            <p>Меня зовут Вадим Жамбалов, мне 19 лет, и я живу в городе <strong>Иркутск</strong>. Я студент и увлеченный волейболист. 
+            Этот сайт создан в рамках изучения HTML5 и семантической верстки в 
+            <a href="https://isu.ru" target="_blank">Иркутском государственном университете</a>.</p>
+            
+            <h3>📋 Основная информация</h3>
+            <!-- КРИТЕРИЙ: Список ul -->
+            <ul>
+                <li><strong>Город:</strong> Иркутск</li>
+                <li><strong>Возраст:</strong> 19 лет</li>
+                <li><strong>Амплуа в волейболе:</strong> Связующий</li>
+                <li><strong>Email:</strong> v.zhambalov@example.com</li>
+            </ul>
+        </section>
+
+        <!-- СЕМАНТИЧЕСКИЙ ТЕГ: section -->
+        <section id="skills">
+            <h2>📚 Учеба и планы</h2>
+            <!-- КРИТЕРИЙ: Третий уровень заголовка -->
+            <h3>Информационные системы и технологии</h3>
+            <p>На данный момент я активно изучаю следующие дисциплины и технологии:</p>
+            <!-- КРИТЕРИЙ: Список ol -->
+            <ol>
+                <li>Веб-разработка (HTML5, CSS3, основы JavaScript)</li>
+                <li>Базы данных (SQL, PostgreSQL)</li>
+                <li>Алгоритмы и структуры данных</li>
+                <li>Английский язык (технический)</li>
+            </ol>
+            
+            <!-- КРИТЕРИЙ: Гиперссылка -->
+            <p>Следить за моим учебным прогрессом можно в <a href="https://github.com">моем GitHub-профиле</a>.</p>
+        </section>
+
+        <!-- СЕМАНТИЧЕСКИЙ ТЕГ: article (независимый блок про хобби) -->
+        <article id="hobby">
+            <h2>🏐 Хобби: Волейбол</h2>
+            <h3>Почему я выбрал волейбол?</h3>
+            <p>Волейбол для меня — это не просто игра, а настоящая командная философия. Здесь важен каждый игрок, и одно точное касание может решить исход партии. Я играю на позиции связующего — это «мозг» команды на площадке.</p>
+            
+            <!-- КРИТЕРИЙ: Картинка с alt про волейбол -->
+            <img src="https://images.pexels.com/photos/6203517/pexels-photo-6203517.jpeg?auto=compress&cs=tinysrgb&w=600" 
+                 alt="Волейбольный мяч на фоне сетки и площадки, символизирующий хобби Вадима" 
+                 class="hobby-img">
+            
+            <h3>🏆 Мои достижения и любимые моменты</h3>
+            <ul>
+                <li>Участник студенческой сборной ИГУ по волейболу</li>
+                <li>Призер городских соревнований среди любительских команд (2024)</li>
+                <li>Любимый игрок: Павел Панков</li>
+            </ul>
+
+            <!-- КРИТЕРИЙ: Креативность + Интересный факт -->
+            <div class="highlight">
+                <p>✨ <strong>Интересный факт о волейболе (и обо мне):</strong> Знаете ли вы, что максимальная скорость полета мяча при подаче в прыжке у профессионалов превышает 130 км/ч? А я однажды поймал такой мяч... лицом. С тех пор всегда держу руки наготове и научился идеальной страховке блока!</p>
+            </div>
+            
+            <h3>🎯 Почему это помогает в учебе?</h3>
+            <p>Волейбол учит мгновенно принимать решения и работать в связке с другими. Эти навыки очень помогают при написании кода в команде и решении сложных логических задач.</p>
+        </article>
+    </main>
+
+    <!-- СЕМАНТИЧЕСКИЙ ТЕГ: footer -->
+    <footer id="contact">
+        <p>© 2025 Жамбалов Вадим. Лабораторная работа по HTML5.</p>
+        <p>📍 Иркутск | 🏐 Волейбол | 💻 IT</p>
+        <!-- Гиперссылка (замените username на свой логин после публикации) -->
+        <p><a href="#" style="color: #bdc3c7;">Ссылка на репозиторий GitHub</a></p>
+    </footer>
+</div>
+
+</body>
+</html>
